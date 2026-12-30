@@ -190,7 +190,7 @@
     {
      "side": "against",
      "grade": "hard",
-     "text": "Dec 28–29: flat at $141.85 vs SOX +0.84%, then −1.23% vs SOX −1.9%; still 5.7% below your $150.49",
+     "text": "Dec 28–29: flat at $141.85 vs SOX +0.84%, then −1.23% vs SOX −1.9%; still 5.7% below James's $150.49",
      "src": [
       "Gotrade (Dec 28 closes: Nvidia $141.85; Intel, AMD, Micron moves)",
       "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-29-2026/"
@@ -253,7 +253,7 @@
     {
      "side": "against",
      "grade": "hard",
-     "text": "Dec 15: −3.56% to $119.22, a 2026 low, vs SOX −0.52%; −20.8% from your $150.49 start",
+     "text": "Dec 15: −3.56% to $119.22, a 2026 low, vs SOX −0.52%; −20.8% from James's $150.49 start",
      "src": [
       "Motley Fool (Dec 15 chips)",
       "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/"
@@ -262,7 +262,7 @@
     {
      "side": "against",
      "grade": "hard",
-     "text": "Dec 11: NVDA/SMH fell to 0.299, below Nov 20's 0.314, as SMH rose 3.27%: your invalidation line",
+     "text": "Dec 11: NVDA/SMH fell to 0.299, below Nov 20's 0.314, as SMH rose 3.27%: James's invalidation line",
      "src": [
       "Quiver Quant (SMH closes)",
       "https://www.quiverquant.com/stock/SMH/historical-prices/"
@@ -815,7 +815,7 @@
      "date": "2026-12-17",
      "kind": "flow",
      "grade": "hard",
-     "what": "Closed $137.77, +11.75%, as the SOX rose 8.65% (all 30 members up) on the Lutnick hearing and the Anthropic $17B chip-loan report. Still 8.5% below your $150.49 start.",
+     "what": "Closed $137.77, +11.75%, as the SOX rose 8.65% (all 30 members up) on the Lutnick hearing and the Anthropic $17B chip-loan report. Still 8.5% below James's $150.49 start.",
      "impact": "An 8%-plus day, 3.1 points ahead of the SOX: a group relief rally, not new fundamentals. Fiscal Q4 in late February and any SEC action remain the tests.",
      "src": [
       [
@@ -3706,7 +3706,7 @@
      "kind": "data",
      "grade": "hard",
      "what": "DRAMeXchange November contract: DDR4 8Gb $28, +1.8% m/m, a record; 128Gb MLC NAND $28.2, −8.0%, the first fall in 23 months.",
-     "impact": "Price leg still rising for DRAM but slowing; NAND has turned. Your 2029 call rests on DRAM.",
+     "impact": "Price leg still rising for DRAM but slowing; NAND has turned. James's 2029 call rests on DRAM.",
      "src": [
       [
        "Seoul Economic Daily",
@@ -6265,6 +6265,6 @@
  "edition": {
   "date": "2026-12-29",
   "kind": "premarket",
-  "line": "No thesis moved. Micron fell 6.3% in two sessions, and December's DRAM contracts are due Dec 31."
+  "line": "Nothing new since the close; Korea and Taiwan trade Dec 30 tonight"
  }
 }

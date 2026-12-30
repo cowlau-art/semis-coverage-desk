@@ -137,7 +137,7 @@ def main(fn):
             if n not in NAMES + ["all"]: err(f"calendar[{i}].names", f"unknown {n}")
     for i, r in enumerate(s.get("claims", {}).get("rows", [])):
         if r.get("outcome") not in OUTCOME: err(f"claims.rows[{i}].outcome", "bad outcome")
-    runs = s.get("runs", [])  # the public snapshot leaves the run log out
+    runs = s.get("runs", [])  # the public copy leaves the run log out
     rd = [r.get("date", "") for r in runs]
     if rd != sorted(rd, reverse=True): err("runs", "must be newest first")
     for i, r in enumerate(runs): iso(f"runs[{i}].date", r.get("date")); maxlen(f"runs[{i}].changed", r.get("changed"), 320)

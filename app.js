@@ -191,7 +191,7 @@ const briefItem = (it, i) => `<div class="item${i ? '' : ' lead'}">
 const edition = () => {
   const e = desk.edition || {},
     old = days(desk.asof) < -3;
-  return `<div class="ed${old ? ' stale' : ''}"><span class="edk">Snapshot</span><span class="edd">${longDate(e.date)}</span><span class="edl">${escapeHtml(e.line)}</span></div>`;
+  return `<div class="ed${old ? ' stale' : ''}"><span class="edk">Edition</span><span class="edd">${longDate(e.date)}</span><span class="edl">${escapeHtml(e.line)}</span></div>`;
 };
 const since = () => {
   if (!lastVisit || !changes.length) return '';
@@ -473,7 +473,7 @@ const context =
 
 const overview =
   () => `<section>${edition()}${since()}${brief()}</section>${today()}${cards()}${calls()}${calendar()}${ideas()}${ledger()}${cycle()}${context()}
-<footer class="foot">A snapshot from December 29, 2026. Picks you make are saved in this browser. Prices come from search results and carry their date. Every figure links to its source. Not investment advice.</footer>`;
+<footer class="foot">Updated after each research run. Picks you make are saved in this browser. Prices come from search results and carry their date. Every figure links to its source. Not investment advice.</footer>`;
 
 const detail = n => {
   const st = k =>
@@ -551,7 +551,7 @@ fetch('state.json', { cache: 'no-store' })
     }
     trackSeen();
     startPicks();
-    $('#asof').textContent = `Snapshot, ${shortDate(d.asof)}, 2026`;
+    $('#asof').textContent = `Data as of ${shortDate(d.asof)}`;
     route();
   })
   .catch(e => {

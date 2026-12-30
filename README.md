@@ -8,7 +8,7 @@ I hold strong views about AI chips. The danger with a strong view is that every 
 
 **[Open it](https://jameskaholau.com/projects/semis-coverage-desk/live/)** · [How and why I built it](https://jameskaholau.com/projects/semis-coverage-desk/)
 
-This is a snapshot from December 29, 2026. My own copy updates on a schedule. This one doesn't.
+It follows my own copy, which is researched every weekday morning and three afternoons a week. `tools/publish.py` makes this one from it, leaving my private notes out.
 
 ## What it does
 
