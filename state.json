@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "asof": "2026-12-29",
- "updated": "2026-12-29T22:50:00Z",
+ "asof": "2026-12-30",
+ "updated": "2026-12-30T13:50:00Z",
  "brief": {
   "headline": "No thesis moved; Micron fell 6.3% in two sessions after the Pentagon delisted China's CXMT; DRAM contracts due Dec 31",
   "items": [
@@ -52,7 +52,7 @@
     ]
    },
    {
-    "text": "DDR5 16Gb spot $49.167 and DDR4 8Gb $38.10 on Dec 28, both unchanged (DRAMeXchange): DDR5 still 3.6% below its $51 November contract. Korea rebounded Dec 29: SK hynix +2.03%, Samsung +1.34%, KOSPI +1.93%.",
+    "text": "DDR5 16Gb spot $49.141 (−0.05%) and DDR4 8Gb $37.90 (−0.53%) Dec 29 (DRAMeXchange): DDR5 still below its $51 November contract. Seoul's last 2026 session Dec 30: SK hynix −2.85% to ₩1,124,000, Samsung −2.76%, KOSPI −1.16%.",
     "grade": "hard",
     "kind": "data",
     "names": [
@@ -63,17 +63,21 @@
     "settles": "DRAMeXchange December contract about Dec 31; Korea December exports Jan 1",
     "src": [
      [
-      "DRAMeXchange (Dec 28 spot)",
+      "DRAMeXchange (Dec 29 spot)",
       "https://dramexchange.com/"
      ],
      [
-      "Sise24 (Dec 29 KOSPI close; SK hynix, Samsung)",
-      "https://sise24.com/insight/2026-12-29-d076d5dd"
+      "Korea JoongAng Daily (Dec 30 close: KOSPI −1.16%, SK hynix −2.85%, Samsung −2.76%)",
+      "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+     ],
+     [
+      "Financial News (Dec 30 close: SK hynix ₩1,124,000, Samsung ₩176,100)",
+      "https://www.fnnews.com/news/202612301554195321"
      ]
     ]
    }
   ],
-  "quiet": "Nvidia flat Dec 28, −1.23% Dec 29; TSMC +0.94% as the Taiex rose 2.39%; 10-year 5.06%; Zweig thrust 0.5673 Dec 28, two sessions to reach 0.615; law-firm ads on Nvidia, SK hynix."
+  "quiet": "TSMC +1.64% to NT$2,175 carried the Taiex; Nvidia −1.23% to $140.11 Dec 29, +0.65% pre-market; 10-year about 5.08%; Fed minutes 2 pm ET; Indonesia says it doesn't re-export Nvidia chips."
  },
  "calls": [
   {
@@ -485,12 +489,12 @@
    "ticker": "NVDA",
    "name": "Nvidia",
    "status": "atrisk",
-   "line": "Flat Dec 28, −1.23% Dec 29 as the export law nears; Senate replies due Dec 31",
+   "line": "−1.23% to $140.11 Dec 29, +0.65% pre-market; export law Jan 1; Senate replies Dec 31",
    "price": {
-    "text": "$141.85",
-    "date": "Dec 28",
-    "day": "+0.01%",
-    "vs": "SOX +0.84%; Dec 29 −1.23% vs SOX −1.9% (closing level not yet found); 5.7% below $150.49"
+    "text": "$140.11",
+    "date": "Dec 29",
+    "day": "−1.23%",
+    "vs": "SOX −1.9%; pre-market +0.65% to $141.01 Dec 30 (Benzinga); 6.9% below $150.49"
    },
    "next_event": {
     "date": "2027-02-25",
@@ -1735,12 +1739,12 @@
    "ticker": "AVGO",
    "name": "Broadcom",
    "status": "watch",
-   "line": "+1.4% Dec 28, −1.5% Dec 29 with the SOX; no company news since Tan's sales",
+   "line": "Named as Oracle's $15.7B lender for OpenAI chips (press); −1.5% Dec 29 with the SOX",
    "price": {
-    "text": "$398.38",
-    "date": "Dec 24",
-    "day": "−0.32%",
-    "vs": "Latest level found; Dec 28 +1.4% vs SOX +0.84%; Dec 29 −1.5% vs SOX −1.9% (TheStreet)"
+    "text": "$397.98",
+    "date": "Dec 29",
+    "day": "−1.5%",
+    "vs": "SOX −1.9% (Stock Analysis); Dec 28 +1.4% vs SOX +0.84%"
    },
    "next_event": {
     "date": "2027-03-04",
@@ -1824,6 +1828,23 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-30",
+     "kind": "fundamental",
+     "grade": "press",
+     "what": "The Information (Dec 29): Broadcom is the unnamed lender of up to $15.7B Oracle disclosed, to buy OpenAI's Jalapeño chips. Both filings show it unnamed: Oracle's at 5.5%, drawable to March 2029; nothing drawn at Nov 30.",
+     "impact": "Volume leg: supports OpenAI as one of the four FY27 XPU customers. Against quality: Broadcom is financing a customer's purchase; watch draws and receivables in the FQ1 10-Q.",
+     "src": [
+      [
+       "Stock Analysis (Broadcom named as Oracle's $15.7B lender; Dec 29 closes)",
+       "https://stockanalysis.com/news/oracle-broadcom-loan-openai-jalapeno-chips/"
+      ],
+      [
+       "Invezz (Dec 30 pre-market: yields, Fed minutes, Broadcom-Oracle)",
+       "https://invezz.com/news/2026/12/30/nasdaq-futures-attempt-rebound-5-things-to-know-before-wall-street-opens"
+      ]
+     ]
+    },
     {
      "date": "2026-12-26",
      "kind": "insider",
@@ -2336,12 +2357,12 @@
    "ticker": "TSM",
    "name": "TSMC",
    "status": "intact",
-   "line": "Rose 0.94% to NT$2,140 as the Taiex jumped 2.39%; Q4 results Jan 14",
+   "line": "Rose 1.64% to NT$2,175, about 280 of the Taiex's 301-point gain; Q4 results Jan 14",
    "price": {
-    "text": "NT$2,140",
-    "date": "Dec 29",
-    "day": "+0.94%",
-    "vs": "Taiex +2.39% to 38,774.44, led by PCB and MediaTek; foreigners bought NT$22.4B; ADR last $348.11 Dec 24"
+    "text": "NT$2,175",
+    "date": "Dec 30",
+    "day": "+1.64%",
+    "vs": "Taiex +0.78% to 39,075.91, TSMC ~90% of the gain; foreigners sold NT$16.4B; ADR last $348.11 Dec 24"
    },
    "next_event": {
     "date": "2027-01-10",
@@ -2717,7 +2738,7 @@
     {
      "text": "DRAM spot price falls below contract",
      "state": "near",
-     "note": "DDR5 16Gb spot $49.17 Dec 24 is below its $51 November contract (hard); DDR4 8Gb $38.10 still above $28",
+     "note": "DDR5 16Gb spot $49.14 Dec 29 (DRAMeXchange) is below its $51 November contract (hard); DDR4 8Gb $37.90 still above $28",
      "since": "2026-12-26"
     }
    ],
@@ -3138,12 +3159,12 @@
    "ticker": "000660.KS",
    "name": "SK hynix",
    "status": "watch",
-   "line": "Rebounded 2% Dec 29 with the KOSPI; CXMT delisting hit its US shares Dec 28",
+   "line": "Fell 2.85% in the year's last Seoul session as the KOSPI lost 1.16%; contracts Dec 31",
    "price": {
-    "text": "₩1,157,000",
-    "date": "Dec 29",
-    "day": "+2.03%",
-    "vs": "KOSPI +1.93% to 5,238.44; Samsung +1.34%; foreigners sold ₩415B; NewDaily shows ₩1,161,000 (+2.38%)"
+    "text": "₩1,124,000",
+    "date": "Dec 30",
+    "day": "−2.85%",
+    "vs": "KOSPI −1.16% to 5,177.80; Samsung −2.76%; foreigners sold ₩244.4B, retail bought ₩1.14T; Seoul shut until Jan 4"
    },
    "next_event": {
     "date": "2026-12-31",
@@ -3876,12 +3897,12 @@
    "ticker": "005930.KS",
    "name": "Samsung",
    "status": "watch",
-   "line": "Rose 1.3% on its ex-dividend day as the KOSPI gained 1.9%; Q4 preliminary about Jan 7",
+   "line": "Fell 2.76% in the year's last Seoul session as the KOSPI lost 1.16%; Q4 preliminary ~Jan 7",
    "price": {
-    "text": "₩181,100",
-    "date": "Dec 29",
-    "day": "+1.34%",
-    "vs": "KOSPI +1.93% to 5,238.44; SK hynix +2.03%; NewDaily shows ₩180,800 (+1.18%)"
+    "text": "₩176,100",
+    "date": "Dec 30",
+    "day": "−2.76%",
+    "vs": "KOSPI −1.16% to 5,177.80; SK hynix −2.85%; foreigners and institutions net sellers"
    },
    "next_event": {
     "date": "2027-01-07",
@@ -6263,8 +6284,8 @@
   }
  ],
  "edition": {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "kind": "premarket",
-  "line": "Nothing new since the close; Korea and Taiwan trade Dec 30 tonight"
+  "line": "Seoul's last 2026 session; SK hynix −2.85%, Samsung −2.76%; TSMC +1.64%; Broadcom named Oracle's $15.7B chip lender"
  }
 }
