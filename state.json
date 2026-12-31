@@ -1,58 +1,12 @@
 {
  "schema": 1,
- "asof": "2026-12-30",
- "updated": "2026-12-30T13:50:00Z",
+ "asof": "2026-12-31",
+ "updated": "2026-12-31T13:55:00Z",
  "brief": {
-  "headline": "No thesis moved; Micron fell 6.3% in two sessions after the Pentagon delisted China's CXMT; DRAM contracts due Dec 31",
+  "headline": "December DRAM contracts: DDR5 fell 9.8% to $46, the first drop; DDR4 flat at $28; NAND cards −13.9%",
   "items": [
    {
-    "text": "Pentagon dropped CXMT, China's biggest DRAM maker, from its 1260H military list (notice Dec 28, 'without prejudice', after an appeals ruling). Micron −1.83% to $746.26 Dec 28, −4.54% Dec 29, vs SOX +0.84%, −1.9%. Commerce curbs on CXMT stay.",
-    "grade": "press",
-    "kind": "legal",
-    "names": [
-     "mu",
-     "skhynix",
-     "samsung"
-    ],
-    "settles": "DRAMeXchange December contract prices about Dec 31; Samsung Q4 preliminary about Jan 7",
-    "src": [
-     [
-      "Benzinga (Pentagon drops CXMT from 1260H list)",
-      "https://www.benzinga.com/markets/tech/26/12/64469744/micron-sk-hynix-shares-slide-as-pentagon-removes-chinese-biggest-dram-chipmaker-cxmt-from-military-blacklist"
-     ],
-     [
-      "TipRanks (CXMT removal; Commerce curbs unchanged)",
-      "https://www.tipranks.com/news/u-s-drops-cxmt-from-chinese-military-list-what-it-means-for-micron-and-sk-hynix"
-     ],
-     [
-      "FinanceFeeds (Micron $746.26 Dec 28; Seoul Dec 29)",
-      "https://financefeeds.com/micron-mu-stock-746-tuesday-seoul-rebounds-after-cxmt-drop-bull-783-bear-705/"
-     ],
-     [
-      "Stock Titan (Dec 29 closes: Nvidia −1.23%, Micron −4.54%)",
-      "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
-     ],
-     [
-      "TheStreet (Dec 29 close: SOX −1.9%, Broadcom −1.5%)",
-      "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43922"
-     ]
-    ]
-   },
-   {
-    "text": "H.4.1 (Dec 28): reserves rose $86.7B to $3,006.2B on Dec 23 as Treasury cash fell $51.9B to $872.5B; total assets $6,758.1B, +$8.4B. The drawdown James counts as printing is under way; it reverses by March.",
-    "grade": "hard",
-    "kind": "macro",
-    "names": [],
-    "settles": "Treasury cash vs its $850B end-December target; H.4.1 for Dec 30; NY Fed schedule about Jan 14",
-    "src": [
-     [
-      "Fed H.4.1 (Dec 28 release, week to Dec 23)",
-      "https://www.federalreserve.gov/releases/h41/current/"
-     ]
-    ]
-   },
-   {
-    "text": "DDR5 16Gb spot $49.141 (−0.05%) and DDR4 8Gb $37.90 (−0.53%) Dec 29 (DRAMeXchange): DDR5 still below its $51 November contract. Seoul's last 2026 session Dec 30: SK hynix −2.85% to ₩1,124,000, Samsung −2.76%, KOSPI −1.16%.",
+    "text": "DRAMeXchange December contracts: DDR5 16Gb $46 from $51 (−9.8%), the first decline; DDR4 8Gb flat at $28 after eight monthly rises; NAND 128Gb MLC $24.25, −13.9% m/m, −20.8% in two months. PC makers hold 12–15 weeks of inventory.",
     "grade": "hard",
     "kind": "data",
     "names": [
@@ -60,24 +14,77 @@
      "skhynix",
      "samsung"
     ],
-    "settles": "DRAMeXchange December contract about Dec 31; Korea December exports Jan 1",
+    "settles": "Korea December chip exports Jan 1; Samsung Q4 preliminary about Jan 7; January contracts about Jan 31",
     "src": [
      [
-      "DRAMeXchange (Dec 29 spot)",
-      "https://dramexchange.com/"
+      "EBN (DRAMeXchange December contracts)",
+      "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
      ],
      [
-      "Korea JoongAng Daily (Dec 30 close: KOSPI −1.16%, SK hynix −2.85%, Samsung −2.76%)",
-      "https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626"
+      "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
+      "https://www.news1.kr/industry/general-industry/6404972"
      ],
      [
-      "Financial News (Dec 30 close: SK hynix ₩1,124,000, Samsung ₩176,100)",
-      "https://www.fnnews.com/news/202612301554195321"
+      "Wccftech (Yonhap: DDR5 contract −9.8%)",
+      "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/"
+     ],
+     [
+      "TrendForce (1Q27 outlook, Dec 29)",
+      "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+     ]
+    ]
+   },
+   {
+    "text": "US tool licenses for SK hynix Wuxi and Dalian and Samsung Xi'an lapse at the end of Dec 31; Commerce's renewal was still pending Dec 30 (last year's came Dec 30). Installed tools keep running if there is a gap.",
+    "grade": "press",
+    "kind": "legal",
+    "names": [
+     "skhynix",
+     "samsung"
+    ],
+    "settles": "A Commerce or company statement on the 2027 licenses; export law takes effect Jan 1",
+    "src": [
+     [
+      "Electronic Times (China fab licenses pending)",
+      "https://en.etnews.com/20261231200006"
+     ]
+    ]
+   },
+   {
+    "text": "Risk-off into year-end: Nasdaq −0.83% to 24,729.82 Dec 30 after minutes showed almost all officials see upside inflation risk; Nvidia −2.46% to $136.67. Dec 31: WTI +5.73% on Iran reports; Micron −1.4%, AMD −1% pre-market.",
+    "grade": "press",
+    "kind": "macro",
+    "names": [
+     "nvda",
+     "mu",
+     "amd"
+    ],
+    "settles": "10-year yield vs 5%; Nasdaq gauge vs 22,618",
+    "src": [
+     [
+      "Eurasia Business News (Dec 30 close, Fed minutes)",
+      "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+     ],
+     [
+      "Finance in Time (Dec 30: Nasdaq 24,729.82)",
+      "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+     ],
+     [
+      "FX Leaders (Nvidia $136.67 Dec 30)",
+      "https://www.fxleaders.com/news/2026/12/31/top-big-tech-movers-nvidia-stock-google-ai-chips/"
+     ],
+     [
+      "Inside AI News (Dec 31 futures, Micron and AMD pre-market)",
+      "https://insideai.news/news/ai-in-business/wall-street-ai-jitters-rate-hikes-2026/17973/"
+     ],
+     [
+      "Phemex (oil +5.7% on Iran; SpaceX GPUs)",
+      "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
      ]
     ]
    }
   ],
-  "quiet": "TSMC +1.64% to NT$2,175 carried the Taiex; Nvidia −1.23% to $140.11 Dec 29, +0.65% pre-market; 10-year about 5.08%; Fed minutes 2 pm ET; Indonesia says it doesn't re-export Nvidia chips."
+  "quiet": "TSMC −1.15% to NT$2,150 in Taiwan's last session; Hankyung's unconfirmed ₩9T Nvidia substrate plan with Samsung Electro-Mechanics; Seoul shut until Jan 4; no picks."
  },
  "calls": [
   {
@@ -85,9 +92,24 @@
    "title": "Memory prices don't roll over before 2029",
    "made": "2026-11-04",
    "verdict": "contested",
-   "verdict_line": "DDR5 spot fell below its $51 contract, DRAM's first top signal; contracts still rise, more slowly.",
+   "verdict_line": "DDR5 contract fell 9.8% in December, the first drop; DDR4 flat; TrendForce still sees 1Q27 up 3–8%.",
    "settles": "DRAMeXchange December contract, about Dec 31 · Korea December exports, Jan 1",
    "evidence": [
+    {
+     "side": "against",
+     "grade": "hard",
+     "text": "December DDR5 16Gb contract $46, −9.8% from $51, the first drop; DDR4 flat at $28; NAND cards −13.9% (DRAMeXchange)",
+     "src": [
+      [
+       "EBN (DRAMeXchange December contracts)",
+       "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+      ],
+      [
+       "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
+       "https://www.news1.kr/industry/general-industry/6404972"
+      ]
+     ]
+    },
     {
      "side": "against",
      "grade": "hard",
@@ -164,15 +186,6 @@
      "side": "for",
      "grade": "hard",
      "text": "DDR4 8Gb contract $28 in November, +1.8% m/m, a record; increases are slowing",
-     "src": [
-      "Seoul Economic Daily",
-      "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand"
-     ]
-    },
-    {
-     "side": "against",
-     "grade": "hard",
-     "text": "128Gb MLC NAND contract −8.0% in November to $28.2, the first fall in 23 months",
      "src": [
       "Seoul Economic Daily",
       "https://en.sedaily.com/market/2026/11/30/dram-price-growth-slows-to-18-percent-in-november-as-nand"
@@ -387,14 +400,14 @@
    "meters": [
     {
      "label": "Nasdaq Composite",
-     "now": 24936.23,
+     "now": 24729.82,
      "line": 22618,
      "wrong_if": "below",
      "fmt": "num",
-     "asof": "2026-12-29",
+     "asof": "2026-12-30",
      "src": [
-      "Reuters via MarketScreener (Dec 29 close: Nasdaq 24,936.23)",
-      "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120"
+      "Finance in Time (Dec 30 close: Nasdaq 24,729.82)",
+      "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
      ]
     }
    ]
@@ -489,12 +502,12 @@
    "ticker": "NVDA",
    "name": "Nvidia",
    "status": "atrisk",
-   "line": "−1.23% to $140.11 Dec 29, +0.65% pre-market; export law Jan 1; Senate replies Dec 31",
+   "line": "Fell 2.46% to $136.67 Dec 30; export law Jan 1; Senate replies due today",
    "price": {
-    "text": "$140.11",
-    "date": "Dec 29",
-    "day": "−1.23%",
-    "vs": "SOX −1.9%; pre-market +0.65% to $141.01 Dec 30 (Benzinga); 6.9% below $150.49"
+    "text": "$136.67",
+    "date": "Dec 30",
+    "day": "−2.46%",
+    "vs": "Nasdaq −0.83%; SOX close not found; 9.2% below $150.49"
    },
    "next_event": {
     "date": "2027-02-25",
@@ -596,6 +609,23 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "fundamental",
+     "grade": "press",
+     "what": "Hankyung (Dec 31): Nvidia plans ₩9T (about $6.7B) for Samsung Electro-Mechanics substrate lines, ₩7T Sejong and ₩2T Busan, contract in January, output in 2029. Neither company has confirmed. Musk: SpaceX runs over 1.2M Blackwell GPUs.",
+     "impact": "Touches the supply-commitments line: another multiyear outlay ahead of revenue. Press only; the commitments figure in the Q4 filing in late February is the test.",
+     "src": [
+      [
+       "Cloud News (Hankyung: Nvidia ₩9T SEMCO plan, unconfirmed)",
+       "https://cloudnews.tech/nvidia-samsung-electro-mechanics-substrate-investment-2029/"
+      ],
+      [
+       "Phemex (oil +5.7% on Iran; SpaceX GPUs)",
+       "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
+      ]
+     ]
+    },
     {
      "date": "2026-12-28",
      "kind": "legal",
@@ -1306,19 +1336,6 @@
        "https://thenextweb.com/news/jensen-huang-senate-banking-committee-lutnick-tim-scott"
       ]
      ]
-    },
-    {
-     "date": "2026-11-17",
-     "kind": "fundamental",
-     "grade": "company",
-     "what": "Q3 beat; Q4 guided to $130B; WSJ reported an SEC civil inquiry",
-     "impact": "Fundamentals confirm; the inquiry is the new risk",
-     "src": [
-      [
-       "Release",
-       "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
-      ]
-     ]
     }
    ]
   },
@@ -1332,7 +1349,7 @@
     "text": "$481.10",
     "date": "Dec 24",
     "day": "−1.34%",
-    "vs": "Latest level found; Dec 28 +0.6% vs SOX +0.84% (Company Chronicle); Dec 29 close not yet found"
+    "vs": "Latest level found; Dec 28 +0.6% vs SOX +0.84% (Company Chronicle); Dec 29–30 closes not found; −1% pre-market Dec 31"
    },
    "next_event": {
     "date": "2027-02-03",
@@ -1744,7 +1761,7 @@
     "text": "$397.98",
     "date": "Dec 29",
     "day": "−1.5%",
-    "vs": "SOX −1.9% (Stock Analysis); Dec 28 +1.4% vs SOX +0.84%"
+    "vs": "SOX −1.9% Dec 29 (Stock Analysis); Dec 30 −1.1%, level not found"
    },
    "next_event": {
     "date": "2027-03-04",
@@ -2357,12 +2374,12 @@
    "ticker": "TSM",
    "name": "TSMC",
    "status": "intact",
-   "line": "Rose 1.64% to NT$2,175, about 280 of the Taiex's 301-point gain; Q4 results Jan 14",
+   "line": "Fell 1.15% to NT$2,150 in Taiwan's last 2026 session; Q4 results Jan 14",
    "price": {
-    "text": "NT$2,175",
-    "date": "Dec 30",
-    "day": "+1.64%",
-    "vs": "Taiex +0.78% to 39,075.91, TSMC ~90% of the gain; foreigners sold NT$16.4B; ADR last $348.11 Dec 24"
+    "text": "NT$2,150",
+    "date": "Dec 31",
+    "day": "−1.15%",
+    "vs": "Taiex −0.62% to 38,835.27, TSMC ~196 of its 241 points; foreigners sold NT$21.5B; Taiex 2026 +34.08%"
    },
    "next_event": {
     "date": "2027-01-10",
@@ -2630,18 +2647,18 @@
    "ticker": "MU",
    "name": "Micron",
    "status": "watch",
-   "line": "Fell 1.8% then 4.5% after the Pentagon delisted China's CXMT; contract print Dec 31",
+   "line": "December DDR5 contract fell 9.8% to $46, the first drop; −2% Dec 30",
    "price": {
     "text": "$746.26",
     "date": "Dec 28",
     "day": "−1.83%",
-    "vs": "SOX +0.84% (ex-dividend day); Dec 29 −4.54% vs SOX −1.9%, level not yet found; two days −6.3% vs SOX −1.1%"
+    "vs": "Dec 29 −4.54%, Dec 30 −2% (levels not found); −1.4% pre-market Dec 31"
    },
    "next_event": {
     "date": "2027-03-24",
     "text": "Fiscal Q2 results (date not announced)"
    },
-   "open_alert": "DDR5 spot below contract; CXMT delisted; December contract print about Dec 31",
+   "open_alert": "First DDR5 contract drop; DDR5 spot back above contract; Korea exports Jan 1",
    "thesis": "The US memory bellwether: same cycle as SK hynix and Samsung, but it reports first and guides a quarter ahead, so its guide is the earliest hard read on James's 2029 view. Its 26 strategic customer agreements are its version of the long-term-contract leg.",
    "thesis_confirmed": false,
    "quarter": {
@@ -2738,7 +2755,7 @@
     {
      "text": "DRAM spot price falls below contract",
      "state": "near",
-     "note": "DDR5 16Gb spot $49.14 Dec 29 (DRAMeXchange) is below its $51 November contract (hard); DDR4 8Gb $37.90 still above $28",
+     "note": "December DDR5 contract fell 9.8% to $46 (hard); DDR5 spot $49.14 Dec 29 is now above it; DDR4 contract flat at $28",
      "since": "2026-12-26"
     }
    ],
@@ -2750,8 +2767,8 @@
    ],
    "events": [
     {
-     "date": "2026-12-31",
-     "text": "DRAMeXchange December contract prices (usually month-end)",
+     "date": "2027-01-31",
+     "text": "DRAMeXchange January contract prices",
      "confirmed": false
     },
     {
@@ -2761,6 +2778,27 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "data",
+     "grade": "hard",
+     "what": "DRAMeXchange December contracts: DDR5 16Gb $46, −9.8% from $51, the first drop; DDR4 8Gb flat at $28 after eight monthly rises; NAND 128Gb MLC $24.25, −13.9% m/m. PC makers hold 12–15 weeks of inventory (News1).",
+     "impact": "Price leg: the first contract decline of the upturn; DDR5 spot ($49.14 Dec 29) now sits above the new contract. Korea's December exports Jan 1 are the next hard print.",
+     "src": [
+      [
+       "EBN (DRAMeXchange December contracts)",
+       "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+      ],
+      [
+       "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
+       "https://www.news1.kr/industry/general-industry/6404972"
+      ],
+      [
+       "Wccftech (Yonhap: DDR5 contract −9.8%)",
+       "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/"
+      ]
+     ]
+    },
     {
      "date": "2026-12-29",
      "kind": "legal",
@@ -3159,7 +3197,7 @@
    "ticker": "000660.KS",
    "name": "SK hynix",
    "status": "watch",
-   "line": "Fell 2.85% in the year's last Seoul session as the KOSPI lost 1.16%; contracts Dec 31",
+   "line": "DDR5 contract fell 9.8% in December; Seoul shut until Jan 4; China licenses pending",
    "price": {
     "text": "₩1,124,000",
     "date": "Dec 30",
@@ -3167,10 +3205,10 @@
     "vs": "KOSPI −1.16% to 5,177.80; Samsung −2.76%; foreigners sold ₩244.4B, retail bought ₩1.14T; Seoul shut until Jan 4"
    },
    "next_event": {
-    "date": "2026-12-31",
-    "text": "DRAMeXchange December contract prices"
+    "date": "2027-01-01",
+    "text": "Korea December exports"
    },
-   "open_alert": "China clouds reportedly cutting contracts; no SK hynix comment",
+   "open_alert": "Wuxi and Dalian tool licenses expire Dec 31; renewal still pending",
    "thesis": "James's stated view: memory prices won't roll over until 2029 at the earliest. Long-term agreements and the HBM moat turn a commodity cycle into something closer to recurring earnings, and a mid-single-digit forward P/E means the market doesn't believe it yet. Tiebreaker: if 2027 estimates keep rising while the stock falls, the drawdown is positioning, not the cycle.",
    "thesis_confirmed": false,
    "quarter": {
@@ -3208,7 +3246,7 @@
     {
      "text": "TrendForce guides 1Q27 conventional DRAM contract prices flat or down",
      "state": "clear",
-     "note": "TrendForce Dec 23: 1Q27 conventional DRAM contracts still rising, 'markedly slower'; PC and server slight rises",
+     "note": "TrendForce Dec 29: 1Q27 conventional DRAM contracts +3–8% q/q, PC DRAM only marginally; NAND −3–8%",
      "since": "2026-12-24"
     },
     {
@@ -3255,11 +3293,6 @@
      "confirmed": false
     },
     {
-     "date": "2026-12-31",
-     "text": "DRAMeXchange December contract prices (usually month-end)",
-     "confirmed": false
-    },
-    {
      "date": "2027-01-01",
      "text": "Korea December exports (usually the 1st)",
      "confirmed": false
@@ -3273,9 +3306,35 @@
      "date": "2027-01-28",
      "text": "Q4 2026 results (date not announced)",
      "confirmed": false
+    },
+    {
+     "date": "2027-01-31",
+     "text": "DRAMeXchange January contract prices",
+     "confirmed": false
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "data",
+     "grade": "hard",
+     "what": "DRAMeXchange December contracts: DDR5 16Gb $46, −9.8% from $51, the first drop; DDR4 8Gb flat at $28 after eight monthly rises; NAND 128Gb MLC $24.25, −13.9% m/m. PC makers hold 12–15 weeks of inventory (News1).",
+     "impact": "Price leg, conventional DRAM, not HBM. TrendForce still guides 1Q27 conventional DRAM +3–8%, so that line stays clear. Wuxi and Dalian tool licenses lapse tonight unless renewed.",
+     "src": [
+      [
+       "EBN (DRAMeXchange December contracts)",
+       "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+      ],
+      [
+       "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
+       "https://www.news1.kr/industry/general-industry/6404972"
+      ],
+      [
+       "TrendForce (1Q27 outlook, Dec 29)",
+       "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+      ]
+     ]
+    },
     {
      "date": "2026-12-29",
      "kind": "legal",
@@ -3897,7 +3956,7 @@
    "ticker": "005930.KS",
    "name": "Samsung",
    "status": "watch",
-   "line": "Fell 2.76% in the year's last Seoul session as the KOSPI lost 1.16%; Q4 preliminary ~Jan 7",
+   "line": "NAND card contracts −13.9% in December; Xi'an license pending; Q4 preliminary ~Jan 7",
    "price": {
     "text": "₩176,100",
     "date": "Dec 30",
@@ -3958,7 +4017,7 @@
     {
      "text": "Enterprise SSD contract prices fall",
      "state": "near",
-     "note": "TrendForce Dec 23 (forecast): 1Q27 enterprise SSD flat, other NAND falling; still no enterprise SSD contract print",
+     "note": "NAND card contracts −13.9% in December (DRAMeXchange); enterprise SSD contract price still unprinted",
      "since": "2026-11-27"
     },
     {
@@ -3987,11 +4046,6 @@
      "confirmed": false
     },
     {
-     "date": "2026-12-31",
-     "text": "DRAMeXchange December contract prices (usually month-end)",
-     "confirmed": false
-    },
-    {
      "date": "2027-01-01",
      "text": "Korea December exports (usually the 1st)",
      "confirmed": false
@@ -4010,9 +4064,35 @@
      "date": "2027-01-28",
      "text": "Full Q4 results and call (date not announced)",
      "confirmed": false
+    },
+    {
+     "date": "2027-01-31",
+     "text": "DRAMeXchange January contract prices",
+     "confirmed": false
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "data",
+     "grade": "hard",
+     "what": "DRAMeXchange December contracts: DDR5 16Gb $46, −9.8% from $51, the first drop; DDR4 8Gb flat at $28 after eight monthly rises; NAND 128Gb MLC $24.25, −13.9% m/m. PC makers hold 12–15 weeks of inventory (News1).",
+     "impact": "Price leg plus NAND: card contracts −20.8% in two months; the enterprise SSD contract is still unprinted. Q4 preliminary about Jan 7 tests the profit line; Xi'an license pending.",
+     "src": [
+      [
+       "EBN (DRAMeXchange December contracts)",
+       "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+      ],
+      [
+       "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
+       "https://www.news1.kr/industry/general-industry/6404972"
+      ],
+      [
+       "Electronic Times (China fab licenses pending)",
+       "https://en.etnews.com/20261231200006"
+      ]
+     ]
+    },
     {
      "date": "2026-12-28",
      "kind": "flow",
@@ -4484,17 +4564,6 @@
   },
   {
    "date": "2026-12-31",
-   "text": "DRAMeXchange December contract prices (usually month-end)",
-   "names": [
-    "mu",
-    "skhynix",
-    "samsung"
-   ],
-   "confirmed": false,
-   "src": "https://www.khan.co.kr/en/article/202611302352007/"
-  },
-  {
-   "date": "2026-12-31",
    "text": "US one-year tool approvals for SK hynix Wuxi and Dalian and Samsung Xi'an expire",
    "names": [
     "skhynix",
@@ -4584,6 +4653,17 @@
    ],
    "confirmed": false,
    "src": ""
+  },
+  {
+   "date": "2027-01-31",
+   "text": "DRAMeXchange January contract prices (usually month-end)",
+   "names": [
+    "mu",
+    "skhynix",
+    "samsung"
+   ],
+   "confirmed": false,
+   "src": "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
   },
   {
    "date": "2027-02-03",
@@ -6275,17 +6355,43 @@
    "closes": "2026-12-30",
    "resolves": "2026-12-31",
    "resolves_on": "DRAMeXchange December contract prices, about Dec 31 (Taipei)",
-   "outcome": null,
-   "outcome_note": "",
+   "outcome": "flat-down",
+   "outcome_note": "DDR4 8Gb December contract $28, flat with November; DDR5 16Gb fell 9.8% to $46 (DRAMeXchange via EBN, News1, Dec 31).",
    "src": [
     "Kyunghyang Shinmun (November contract prices)",
     "https://www.khan.co.kr/en/article/202611302352007/"
    ]
+  },
+  {
+   "id": "samsung-q4-op",
+   "topic": "memory",
+   "posted": "2026-12-31",
+   "question": "Samsung's Q4 preliminary results come out about Jan 7. Will operating profit top Q3's ₩107.4T?",
+   "context": "Q3 operating profit ₩107.4T, chips ₩106.5T (Samsung release, Oct 29). December DDR5 contract −9.8%.",
+   "options": [
+    {
+     "id": "above",
+     "label": "Above ₩107.4T"
+    },
+    {
+     "id": "below",
+     "label": "₩107.4T or below"
+    }
+   ],
+   "closes": "2027-01-06",
+   "resolves": "2027-01-07",
+   "resolves_on": "Samsung Q4 preliminary earnings guidance, about Jan 7 (Seoul)",
+   "outcome": null,
+   "outcome_note": "",
+   "src": [
+    "Samsung (Q3 2026 results)",
+    "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
+   ]
   }
  ],
  "edition": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "kind": "premarket",
-  "line": "Seoul's last 2026 session; SK hynix −2.85%, Samsung −2.76%; TSMC +1.64%; Broadcom named Oracle's $15.7B chip lender"
+  "line": "December DRAM contracts; DDR5 −9.8% to $46, the first drop; DDR4 flat, settling the DDR4 call '$28 or below'; TSMC −1.15%; oil +5.7%"
  }
 }
