@@ -1,90 +1,99 @@
 {
  "schema": 1,
  "asof": "2026-12-31",
- "updated": "2026-12-31T13:55:00Z",
+ "updated": "2026-12-31T22:31:00Z",
  "brief": {
-  "headline": "December DRAM contracts: DDR5 fell 9.8% to $46, the first drop; DDR4 flat at $28; NAND cards −13.9%",
+  "headline": "Micron fell 8.9% in three sessions after DDR5's first contract drop; 10-year at 5.20%, its highest close since Oct 13",
   "items": [
    {
-    "text": "DRAMeXchange December contracts: DDR5 16Gb $46 from $51 (−9.8%), the first decline; DDR4 8Gb flat at $28 after eight monthly rises; NAND 128Gb MLC $24.25, −13.9% m/m, −20.8% in two months. PC makers hold 12–15 weeks of inventory.",
+    "text": "Micron −2.61% to $680.03 Dec 31 after $698.22 Dec 30: −8.9% from $746.26 Dec 28, while SK hynix fell 0.9% and Samsung 1.5% in Seoul Dec 28–30 (Seoul shut until Jan 4). Nvidia −1.33% to $134.85, AMD −1.41%, Broadcom −1.74%, Intel −1.86%.",
     "grade": "hard",
-    "kind": "data",
+    "kind": "flow",
     "names": [
      "mu",
      "skhynix",
-     "samsung"
+     "samsung",
+     "nvda"
     ],
-    "settles": "Korea December chip exports Jan 1; Samsung Q4 preliminary about Jan 7; January contracts about Jan 31",
+    "settles": "Korea December chip exports Jan 1; Samsung Q4 preliminary about Jan 7; Seoul reopens Jan 4",
     "src": [
      [
-      "EBN (DRAMeXchange December contracts)",
-      "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+      "Stock Titan (Dec 31 closes: Micron −2.61%, Anthropic, Brent)",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
      ],
      [
-      "News1 (PC DRAM flat at $28; NAND −13.9%; TrendForce outlook cut)",
-      "https://www.news1.kr/industry/general-industry/6404972"
+      "24/7 Wall St (Micron $698.22 Dec 30; quote $680.03)",
+      "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/"
      ],
      [
-      "Wccftech (Yonhap: DDR5 contract −9.8%)",
-      "https://wccftech.com/ddr5-contract-price-drops-by-9-8-the-first-ever-drop-in-months/"
+      "Motley Fool (Dec 31 close: Nvidia $134.85, AMD, Intel)",
+      "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
      ],
      [
-      "TrendForce (1Q27 outlook, Dec 29)",
-      "https://www.trendforce.com/presscenter/news/20261229-13376.html"
+      "Trading Economics (Dec 31 close: Broadcom $386.85, Nvidia)",
+      "https://tradingeconomics.com/united-states/stock-market"
      ]
     ]
    },
    {
-    "text": "US tool licenses for SK hynix Wuxi and Dalian and Samsung Xi'an lapse at the end of Dec 31; Commerce's renewal was still pending Dec 30 (last year's came Dec 30). Installed tools keep running if there is a gap.",
+    "text": "US tool licenses for SK hynix Wuxi and Dalian and Samsung Xi'an were not renewed before year-end (Money Today, iNews24); from January each shipment needs its own license. Installed tools keep running; last year's approval came Dec 30.",
     "grade": "press",
     "kind": "legal",
     "names": [
      "skhynix",
      "samsung"
     ],
-    "settles": "A Commerce or company statement on the 2027 licenses; export law takes effect Jan 1",
+    "settles": "A Commerce or company statement on the 2027 licenses",
     "src": [
      [
-      "Electronic Times (China fab licenses pending)",
-      "https://en.etnews.com/20261231200006"
+      "Money Today via Supple (China tool licenses not renewed by year-end)",
+      "https://supple.kr/news/cmybekf5g82flbpbo0hkx86u3"
+     ],
+     [
+      "iNews24 (case-by-case licenses from January)",
+      "https://m.inews24.com/view/9994181"
+     ],
+     [
+      "vlsi.kr (license expiry; fab conversions)",
+      "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/"
      ]
     ]
    },
    {
-    "text": "Risk-off into year-end: Nasdaq −0.83% to 24,729.82 Dec 30 after minutes showed almost all officials see upside inflation risk; Nvidia −2.46% to $136.67. Dec 31: WTI +5.73% on Iran reports; Micron −1.4%, AMD −1% pre-market.",
-    "grade": "press",
+    "text": "10-year +12bp to 5.20% Dec 31 on reports of new US strikes on Iran; Brent +7.13% to $90.33; VIX 17.69. Nasdaq −0.96% to 24,493.17, 8.3% above James's line; SOX +31.9% in 2026 after −26% in Q4. NYSE Zweig window closed unfired.",
+    "grade": "hard",
     "kind": "macro",
     "names": [
      "nvda",
-     "mu",
-     "amd"
+     "amd",
+     "avgo"
     ],
-    "settles": "10-year yield vs 5%; Nasdaq gauge vs 22,618",
+    "settles": "10-year vs 5%; Nasdaq gauge vs 22,618; FOMC Jan 27",
     "src": [
      [
-      "Eurasia Business News (Dec 30 close, Fed minutes)",
-      "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+      "TheStreet (Dec 31: 10-year 5.20%, VIX 17.69, SOX intraday)",
+      "https://pro.thestreet.com/stock-market-today/2026-12-31"
      ],
      [
-      "Finance in Time (Dec 30: Nasdaq 24,729.82)",
-      "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+      "Stock Titan (Dec 31 closes: Micron −2.61%, Anthropic, Brent)",
+      "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
      ],
      [
-      "FX Leaders (Nvidia $136.67 Dec 30)",
-      "https://www.fxleaders.com/news/2026/12/31/top-big-tech-movers-nvidia-stock-google-ai-chips/"
+      "AP via Yahoo Finance (Dec 31 index closes: Nasdaq 24,493.17)",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
      ],
      [
-      "Inside AI News (Dec 31 futures, Micron and AMD pre-market)",
-      "https://insideai.news/news/ai-in-business/wall-street-ai-jitters-rate-hikes-2026/17973/"
+      "The Standard (SOX +31.9% in 2026; Nvidia −27.7%)",
+      "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
      ],
      [
-      "Phemex (oil +5.7% on Iran; SpaceX GPUs)",
-      "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
+      "The Trading Tools (Zweig thrust, Dec 30)",
+      "https://www.thetrading.tools/zweig-breadth-thrust"
      ]
     ]
    }
   ],
-  "quiet": "TSMC −1.15% to NT$2,150 in Taiwan's last session; Hankyung's unconfirmed ₩9T Nvidia substrate plan with Samsung Electro-Mechanics; Seoul shut until Jan 4; no picks."
+  "quiet": "No Nvidia board replies to the Senate reported by the Dec 31 deadline; Anthropic −5.65% to $144.70; Treasury cash back up to $913.9B Dec 29; Taiwan and Seoul shut."
  },
  "calls": [
   {
@@ -200,10 +209,25 @@
    "made": "2026-11-28",
    "start": "$150.49 on Nov 27",
    "verdict": "against",
-   "verdict_line": "Line hit Dec 11; $141.85 Dec 28, then −1.23% Dec 29; export law in force Jan 1 unsigned.",
+   "verdict_line": "Line hit Dec 11; $134.85 Dec 31, −27.7% in 2026; export law in force Jan 1 unsigned.",
    "settles": "Commerce remote-access rule, within weeks · fiscal Q4, late Feb",
    "invalidation": "The SEC inquiry widens (Wells notice or restatement), or NVDA/SMH makes a new low while SMH rises",
    "evidence": [
+    {
+     "side": "against",
+     "grade": "hard",
+     "text": "Dec 31: −1.33% to $134.85, 10.4% below James's $150.49; −27.7% in 2026 and −41% in Q4",
+     "src": [
+      [
+       "Motley Fool (Dec 31 close: Nvidia $134.85, AMD, Intel)",
+       "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+      ],
+      [
+       "The Standard (SOX +31.9% in 2026; Nvidia −27.7%)",
+       "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+      ]
+     ]
+    },
     {
      "side": "against",
      "grade": "hard",
@@ -252,15 +276,6 @@
     {
      "side": "against",
      "grade": "press",
-     "text": "Board letter (Reuters): consulted Bessent and the DNI before reinstating Huang; Senate seeks agency records",
-     "src": [
-      "Reuters via Investing.com (Nvidia board letter)",
-      "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899"
-     ]
-    },
-    {
-     "side": "against",
-     "grade": "press",
      "text": "Reuters: China shipments of export-compliant L20 and RTX Pro chips halted; no Nvidia comment",
      "src": [
       "Reuters via Yahoo Finance (China halt)",
@@ -302,10 +317,36 @@
    "title": "SOX, SMH and memory rebound to new highs on the 1998 path",
    "made": "2026-11-28",
    "verdict": "contested",
-   "verdict_line": "Nasdaq 24,936 Dec 29, 10.2% above the line; the SOX fell 1.9% that day, 10-year 5.06%.",
+   "verdict_line": "Nasdaq 24,493 Dec 31, 8.3% above the line after four down days; 10-year 5.20%.",
    "settles": "The Nasdaq's Nov 20 close, about 22,618 · TrendForce 1Q27 call, late Dec",
    "invalidation": "A Nasdaq Composite close below the Nov 20 close, about 22,618",
    "evidence": [
+    {
+     "side": "for",
+     "grade": "hard",
+     "text": "Dec 31: Nasdaq −0.96% to 24,493.17, still 8.3% above the line; SOX +31.9% in 2026 after −26% in Q4",
+     "src": [
+      [
+       "AP via Yahoo Finance (Dec 31 index closes: Nasdaq 24,493.17)",
+       "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
+      ],
+      [
+       "The Standard (SOX +31.9% in 2026; Nvidia −27.7%)",
+       "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+      ]
+     ]
+    },
+    {
+     "side": "against",
+     "grade": "hard",
+     "text": "10-year +12bp to 5.20% Dec 31, its highest close since Oct 13, on Iran strike reports; VIX 17.69",
+     "src": [
+      [
+       "TheStreet (Dec 31: 10-year 5.20%, VIX 17.69, SOX intraday)",
+       "https://pro.thestreet.com/stock-market-today/2026-12-31"
+      ]
+     ]
+    },
     {
      "side": "for",
      "grade": "hard",
@@ -331,24 +372,6 @@
      "src": [
       "Fed Up Report (Dec 24 close: SOX, VIX, 10-year)",
       "https://daveweisberger.substack.com/p/the-fed-up-report-closing-recap-thursday-ae8"
-     ]
-    },
-    {
-     "side": "for",
-     "grade": "hard",
-     "text": "Dec 24: Nasdaq +0.63% to 25,187.15, 11.4% above the line; SOX −0.90%; S&P +0.71% to 7,430.93",
-     "src": [
-      "Seoul Economic Daily (Dec 24 US close)",
-      "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
-     ]
-    },
-    {
-     "side": "for",
-     "grade": "hard",
-     "text": "Dec 23: SOX +1.75%, Nasdaq +1.14% to 25,028.96, 10.7% above the line; S&P +0.82% to 7,378.44",
-     "src": [
-      "GSM Global News (Dec 23 index closes)",
-      "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
      ]
     },
     {
@@ -400,14 +423,14 @@
    "meters": [
     {
      "label": "Nasdaq Composite",
-     "now": 24729.82,
+     "now": 24493.17,
      "line": 22618,
      "wrong_if": "below",
      "fmt": "num",
-     "asof": "2026-12-30",
+     "asof": "2026-12-31",
      "src": [
-      "Finance in Time (Dec 30 close: Nasdaq 24,729.82)",
-      "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+      "AP via Yahoo Finance (Dec 31 index closes: Nasdaq 24,493.17)",
+      "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
      ]
     }
    ]
@@ -417,9 +440,20 @@
    "title": "Fed and Treasury printing outweighs the rate hike",
    "made": "2026-11-28",
    "verdict": "contested",
-   "verdict_line": "Reserves rose $86.7B to $3.0T in the week to Dec 23 as Treasury cash fell; officials still lean to hikes.",
+   "verdict_line": "Treasury cash back up to $913.9B Dec 29 from $872.5B Dec 23; officials still lean to hikes.",
    "settles": "Weekly H.4.1 · Treasury cash path to end-December · NY Fed's next schedule, mid-January",
    "evidence": [
+    {
+     "side": "against",
+     "grade": "hard",
+     "text": "Treasury cash rose to $913.9B Dec 29 from $872.5B Dec 23, $63.9B above the $850B year-end aim (DTS)",
+     "src": [
+      [
+       "Daily Treasury Statement (Fiscal Data: TGA closing balance)",
+       "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:gte:2026-12-15&sort=-record_date&page[size]=40"
+      ]
+     ]
+    },
     {
      "side": "for",
      "grade": "hard",
@@ -502,18 +536,18 @@
    "ticker": "NVDA",
    "name": "Nvidia",
    "status": "atrisk",
-   "line": "Fell 2.46% to $136.67 Dec 30; export law Jan 1; Senate replies due today",
+   "line": "−1.33% to $134.85 Dec 31, −27.7% in 2026; export law in force Jan 1",
    "price": {
-    "text": "$136.67",
-    "date": "Dec 30",
-    "day": "−2.46%",
-    "vs": "Nasdaq −0.83%; SOX close not found; 9.2% below $150.49"
+    "text": "$134.85",
+    "date": "Dec 31",
+    "day": "−1.33%",
+    "vs": "Nasdaq −0.96%; SOX −2.2% intraday (close not found); 10.4% below $150.49; 2026 −27.7%"
    },
    "next_event": {
     "date": "2027-02-25",
     "text": "Fiscal Q4 FY27 results (TBA)"
    },
-   "open_alert": "Export bill becomes law Jan 1 unsigned; board replies to the Senate due Dec 31",
+   "open_alert": "Export law in force Jan 1; board's Senate replies were due Dec 31, none reported",
    "thesis": "Earnings power is real and still compounding. The multiple depends on trust in the reported numbers (the SEC inquiry, customer guarantees, supply commitments) and on management stability. Nvidia lagged its own peer group for 14 months before the October high, and the warnings were in filings, not prices.",
    "thesis_confirmed": false,
    "quarter": {
@@ -569,7 +603,7 @@
     {
      "text": "New disclosures about Huang, or director departures after the reinstatement",
      "state": "hit",
-     "note": "Hit Dec 5. Dec 21 staff letter: Huang 'deeply regret[s]' personal failings (The National); Senate replies due Dec 31",
+     "note": "Hit Dec 5. Board and GC replies to the Senate were due Dec 31; none reported by the close. Singapore charged Megaspeed Dec 28",
      "since": "2026-12-05"
     },
     {
@@ -623,6 +657,19 @@
       [
        "Phemex (oil +5.7% on Iran; SpaceX GPUs)",
        "https://phemex.com/news/article/us-premarket-futures-fall-oil-surges-5-on-iran-tensions-spacex-reveals-12m-nvidia-gpu-fleet-108176"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-28",
+     "kind": "legal",
+     "grade": "press",
+     "what": "Singapore prosecutors charged Megaspeed (Dec 28) with conspiring to transfer 576 Dell and Asus servers with Nvidia H800s, about $161.8M, in Jan–May 2024. Megaspeed denies it; court Feb 22. Nvidia is not charged and gave no comment.",
+     "impact": "Touches the inquiry line through diversion, not Nvidia's own books: still no Wells notice or restatement. Board replies to the Senate were due Dec 31; the Jan 29 hearing request stands.",
+     "src": [
+      [
+       "Stock Analysis (Singapore charges Megaspeed, Dec 28)",
+       "https://stockanalysis.com/news/singapore-charges-megaspeed-nvidia-servers/"
       ]
      ]
     },
@@ -1323,19 +1370,6 @@
        "https://www.stocktitan.net/sec-filings/NVDA/form-4-nvidia-corp-insider-trading-activity-64fc0b30a4da.html"
       ]
      ]
-    },
-    {
-     "date": "2026-11-18",
-     "kind": "governance",
-     "grade": "press",
-     "what": "Huang agreed to a House interview on Dec 1 and a public Senate Banking hearing (Dec 3 requested)",
-     "impact": "First testimony; could bring new disclosures",
-     "src": [
-      [
-       "TNW",
-       "https://thenextweb.com/news/jensen-huang-senate-banking-committee-lutnick-tim-scott"
-      ]
-     ]
     }
    ]
   },
@@ -1344,12 +1378,12 @@
    "ticker": "AMD",
    "name": "AMD",
    "status": "watch",
-   "line": "No AMD news; up 0.6% Dec 28 with the SOX; export law takes effect Jan 1",
+   "line": "No AMD news; −1.41% to $466.37 Dec 31 with the group; export law Jan 1",
    "price": {
-    "text": "$481.10",
-    "date": "Dec 24",
-    "day": "−1.34%",
-    "vs": "Latest level found; Dec 28 +0.6% vs SOX +0.84% (Company Chronicle); Dec 29–30 closes not found; −1% pre-market Dec 31"
+    "text": "$466.37",
+    "date": "Dec 31",
+    "day": "−1.41%",
+    "vs": "Nvidia −1.33%, Nasdaq −0.96%; −3.1% from $481.10 Dec 24 (Motley Fool)"
    },
    "next_event": {
     "date": "2027-02-03",
@@ -1756,12 +1790,12 @@
    "ticker": "AVGO",
    "name": "Broadcom",
    "status": "watch",
-   "line": "Named as Oracle's $15.7B lender for OpenAI chips (press); −1.5% Dec 29 with the SOX",
+   "line": "−1.74% to $386.85 Dec 31; Oracle-loan report still unconfirmed by Broadcom",
    "price": {
-    "text": "$397.98",
-    "date": "Dec 29",
-    "day": "−1.5%",
-    "vs": "SOX −1.9% Dec 29 (Stock Analysis); Dec 30 −1.1%, level not found"
+    "text": "$386.85",
+    "date": "Dec 31",
+    "day": "−1.74%",
+    "vs": "Nvidia −1.33%, Nasdaq −0.96%; −2.8% from $397.98 Dec 29 (Trading Economics)"
    },
    "next_event": {
     "date": "2027-03-04",
@@ -2087,12 +2121,12 @@
    "ticker": "INTC",
    "name": "Intel",
    "status": "atrisk",
-   "line": "Up 2.4% Dec 28 vs the SOX's 0.84%; no company news; Q4 date not yet set",
+   "line": "−1.86% to $55.52 Dec 31, about −54% this quarter; Q4 date not yet set",
    "price": {
-    "text": "$57.07",
-    "date": "Dec 24",
-    "day": "−1.60%",
-    "vs": "Latest level found; Dec 28 +2.40% vs SOX +0.84% (Gotrade); Dec 29 close not yet found; quarter −52.5% to Dec 24"
+    "text": "$55.52",
+    "date": "Dec 31",
+    "day": "−1.86%",
+    "vs": "Dec 30 $56.57 (JKN); AMD −1.41%; quarter −53.8% from $120.23 (Motley Fool)"
    },
    "next_event": {
     "date": "2027-01-28",
@@ -2647,12 +2681,12 @@
    "ticker": "MU",
    "name": "Micron",
    "status": "watch",
-   "line": "December DDR5 contract fell 9.8% to $46, the first drop; −2% Dec 30",
+   "line": "−2.61% to $680.03 Dec 31, −8.9% in three sessions; DDR5 contract −9.8%",
    "price": {
-    "text": "$746.26",
-    "date": "Dec 28",
-    "day": "−1.83%",
-    "vs": "Dec 29 −4.54%, Dec 30 −2% (levels not found); −1.4% pre-market Dec 31"
+    "text": "$680.03",
+    "date": "Dec 31",
+    "day": "−2.61%",
+    "vs": "Dec 30 $698.22 (24/7 Wall St); −8.9% from Dec 28 vs SK hynix −0.9%, Samsung −1.5% Dec 28–30"
    },
    "next_event": {
     "date": "2027-03-24",
@@ -2778,6 +2812,27 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "flow",
+     "grade": "hard",
+     "what": "Fell 2.61% to $680.03 Dec 31 after $698.22 Dec 30: −8.9% from $746.26 Dec 28, while SK hynix fell 0.9% and Samsung 1.5% in Seoul Dec 28–30. Nvidia −1.33%, AMD −1.41% Dec 31.",
+     "impact": "Flow after December's first DDR5 contract cut: Micron is pricing the turn ahead of the Korean names, the reverse of the China-contract idea. Korea's December exports Jan 1 test it.",
+     "src": [
+      [
+       "Stock Titan (Dec 31 closes: Micron −2.61%, Anthropic, Brent)",
+       "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+      ],
+      [
+       "24/7 Wall St (Micron $698.22 Dec 30; quote $680.03)",
+       "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/"
+      ],
+      [
+       "Motley Fool (Dec 31 close: Nvidia $134.85, AMD, Intel)",
+       "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "data",
@@ -3197,7 +3252,7 @@
    "ticker": "000660.KS",
    "name": "SK hynix",
    "status": "watch",
-   "line": "DDR5 contract fell 9.8% in December; Seoul shut until Jan 4; China licenses pending",
+   "line": "China tool licenses not renewed by year-end (press); Korea exports Jan 1",
    "price": {
     "text": "₩1,124,000",
     "date": "Dec 30",
@@ -3208,7 +3263,7 @@
     "date": "2027-01-01",
     "text": "Korea December exports"
    },
-   "open_alert": "Wuxi and Dalian tool licenses expire Dec 31; renewal still pending",
+   "open_alert": "Wuxi and Dalian licenses not renewed by Dec 31 (press); shipments case by case",
    "thesis": "James's stated view: memory prices won't roll over until 2029 at the earliest. Long-term agreements and the HBM moat turn a commodity cycle into something closer to recurring earnings, and a mid-single-digit forward P/E means the market doesn't believe it yet. Tiebreaker: if 2027 estimates keep rising while the stock falls, the drawdown is positioning, not the cycle.",
    "thesis_confirmed": false,
    "quarter": {
@@ -3314,6 +3369,27 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "legal",
+     "grade": "press",
+     "what": "Money Today and iNews24 (Dec 31): US annual tool licenses for Wuxi and Dalian were not renewed before year-end; from January each tool or parts shipment needs its own license. Installed tools keep running; talks with BIS continue.",
+     "impact": "Supply leg: slower upgrades at fabs making about 30–35% of its DRAM and 40–45% of its NAND (press estimates) would trim supply, not demand. A Commerce or company statement settles it.",
+     "src": [
+      [
+       "Money Today via Supple (China tool licenses not renewed by year-end)",
+       "https://supple.kr/news/cmybekf5g82flbpbo0hkx86u3"
+      ],
+      [
+       "iNews24 (case-by-case licenses from January)",
+       "https://m.inews24.com/view/9994181"
+      ],
+      [
+       "vlsi.kr (license expiry; fab conversions)",
+       "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "data",
@@ -3956,7 +4032,7 @@
    "ticker": "005930.KS",
    "name": "Samsung",
    "status": "watch",
-   "line": "NAND card contracts −13.9% in December; Xi'an license pending; Q4 preliminary ~Jan 7",
+   "line": "Xi'an tool license not renewed by year-end (press); Q4 preliminary about Jan 7",
    "price": {
     "text": "₩176,100",
     "date": "Dec 30",
@@ -3967,7 +4043,7 @@
     "date": "2027-01-07",
     "text": "Q4 preliminary (TBA)"
    },
-   "open_alert": "ByteDance contract report unanswered; enterprise SSD contract price still unprinted",
+   "open_alert": "ByteDance contract report unanswered; Xi'an license not renewed by year-end (press)",
    "thesis": "The broadest way to own the memory shortage: HBM4 now sells at scale, NAND is moving to multi-year contracts as server SSDs pass 60% of NAND revenue, and foundry adds optionality through HBM base dies and 2nm. Mobile and TV are a partial hedge when memory costs bite. It shares SK hynix's cycle risk.",
    "thesis_confirmed": false,
    "quarter": {
@@ -4072,6 +4148,27 @@
     }
    ],
    "log": [
+    {
+     "date": "2026-12-31",
+     "kind": "legal",
+     "grade": "press",
+     "what": "Money Today and iNews24 (Dec 31): the US annual tool license for the Xi'an NAND fab, about 40% of Samsung's NAND output, was not renewed before year-end; from January shipments need individual licenses. Installed tools run on.",
+     "impact": "NAND supply leg: a long gap would slow Xi'an's 286-layer conversion (vlsi.kr) while NAND contracts fall. Q4 preliminary about Jan 7 tests the profit line.",
+     "src": [
+      [
+       "Money Today via Supple (China tool licenses not renewed by year-end)",
+       "https://supple.kr/news/cmybekf5g82flbpbo0hkx86u3"
+      ],
+      [
+       "iNews24 (case-by-case licenses from January)",
+       "https://m.inews24.com/view/9994181"
+      ],
+      [
+       "vlsi.kr (license expiry; fab conversions)",
+       "https://www.vlsi.kr/en/china-fab-license-expiry-2027-en/"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "data",
@@ -4862,15 +4959,15 @@
   ],
   "now": [
    "Spot: DDR4 8Gb $38.10 and DDR5 16Gb $49.167 on Dec 28, both unchanged (DRAMeXchange). 512Gb TLC NAND wafer $9.236 in the week to Dec 21, −1.48% (TrendForce)",
-   "Contract: DDR4 8Gb $28 in November, +1.8% m/m, a record; DDR5 16Gb $51, from $50 in October (TrendForce); 128Gb MLC NAND $28.2, −8.0%, the first fall in 23 months",
+   "Contract: December DDR5 16Gb $46, −9.8% from $51, the first drop; DDR4 8Gb flat at $28 after eight rises; 128Gb MLC NAND $24.25, −13.9% (DRAMeXchange via EBN, News1)",
    "TrendForce 1Q27 (Dec 23): conventional DRAM still rising, markedly slower; NAND falling except enterprise SSD, flat. Dec 21: consumer DRAM falls from late 2027 (forecast)",
-   "Top signal, spot below contract: fired for NAND in November and for DDR5 16Gb about Dec 21 ($50.83 vs $51); not for DDR4"
+   "Top signal, spot below contract: fired for NAND in November and for DDR5 16Gb about Dec 21; after December's cut, DDR5 spot ($49.14 Dec 29) sits above the $46 contract; not fired for DDR4"
   ]
  },
  "context": [
   {
    "title": "Rates",
-   "text": "The Fed hiked 0.25 point Dec 9 to 4.00–4.25%, 12–0; the 2027 median dot rose to 4.6%. Williams wants policy 'somewhat more restrictive'; Hammack sees 'a few more' 2027 hikes. November PCE (Dec 23): 3.8% y/y, core 3.4%, the highest since November 2023. 10-year 5.06% Dec 29, above 5% after a weak 7-year auction. In the project's V-recovery study, rising-rate cases had a 24% median drawdown vs 11%.",
+   "text": "The Fed hiked 0.25 point Dec 9 to 4.00–4.25%, 12–0; the 2027 median dot rose to 4.6%. Williams wants policy 'somewhat more restrictive'; Hammack sees 'a few more' 2027 hikes. November PCE (Dec 23): 3.8% y/y, core 3.4%, the highest since November 2023. 10-year +12bp to 5.20% Dec 31, its highest close since Oct 13, as oil jumped on Iran strike reports (Brent +7.13% to $90.33). In the project's V-recovery study, rising-rate cases had a 24% median drawdown vs 11%.",
    "src": [
     [
      "StockAnalysis (Fed decision)",
@@ -4895,12 +4992,20 @@
     [
      "Yahoo Finance (Dec 29 close: 10-year 5.06%, VIX 15.55)",
      "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    ],
+    [
+     "TheStreet (Dec 31: 10-year 5.20%, VIX 17.69, SOX intraday)",
+     "https://pro.thestreet.com/stock-market-today/2026-12-31"
+    ],
+    [
+     "Stock Titan (Dec 31 closes: Micron −2.61%, Anthropic, Brent)",
+     "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
     ]
    ]
   },
   {
    "title": "Liquidity",
-   "text": "NY Fed bill buying restarted Dec 15: about $10B Dec 14–Jan 14 on top of $12.4B of reinvestment. H.4.1 (Dec 28 release): on Dec 23 total assets $6,758.1B (+$8.4B); reserves $3,006.2B, up $86.7B, as Treasury cash fell $51.9B to $872.5B. Repo use $1M. Treasury aims for $850B at year-end, then $1.000T by end-March.",
+   "text": "NY Fed bill buying restarted Dec 15: about $10B Dec 14–Jan 14 on top of $12.4B of reinvestment. H.4.1 (Dec 28 release): on Dec 23 total assets $6,758.1B (+$8.4B); reserves $3,006.2B, up $86.7B, as Treasury cash fell $51.9B to $872.5B. Repo use $1M. Treasury aims for $850B at year-end, then $1.000T by end-March. Daily Treasury Statement: cash back up to $913.9B Dec 29, $63.9B above that aim.",
    "src": [
     [
      "Fed H.4.1 (Dec 28 release, week to Dec 23)",
@@ -4909,6 +5014,10 @@
     [
      "NY Fed purchase schedule",
      "https://newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    ],
+    [
+     "Daily Treasury Statement (Fiscal Data: TGA closing balance)",
+     "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:gte:2026-12-15&sort=-record_date&page[size]=40"
     ]
    ]
   },
@@ -4954,18 +5063,22 @@
   },
   {
    "title": "Positioning",
-   "text": "VIX 15.55 Dec 29, from 14.82 Dec 24. SOX +0.84% Dec 28, −1.9% Dec 29; Nasdaq 24,936.23. NYSE Zweig thrust 0.5673 Dec 28 with two sessions left to reach 0.615 (washout Dec 15). Anthropic's next unlock starts Jan 5 (unconfirmed schedule). BofA's December survey: 56% expect a hyperscaler capex cut within six months.",
+   "text": "VIX 17.69 Dec 31, from 16.82. Nasdaq −0.96% to 24,493.17, a fourth down day; SOX +31.9% for 2026 after −26% in Q4. NYSE Zweig window closed without a thrust: 0.4837 Dec 30, neutral. Anthropic's next unlock starts Jan 5 (unconfirmed schedule). BofA's December survey: 56% expect a hyperscaler capex cut within six months.",
    "src": [
     [
-     "Yahoo Finance (Dec 29 close: 10-year 5.06%, VIX 15.55)",
-     "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     "TheStreet (Dec 31: 10-year 5.20%, VIX 17.69, SOX intraday)",
+     "https://pro.thestreet.com/stock-market-today/2026-12-31"
     ],
     [
-     "TheStreet (Dec 29 close: SOX −1.9%, Broadcom −1.5%)",
-     "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43922"
+     "AP via Yahoo Finance (Dec 31 index closes: Nasdaq 24,493.17)",
+     "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
     ],
     [
-     "The Trading Tools (Zweig thrust, Dec 28)",
+     "The Standard (SOX +31.9% in 2026; Nvidia −27.7%)",
+     "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    ],
+    [
+     "The Trading Tools (Zweig thrust, Dec 30)",
      "https://www.thetrading.tools/zweig-breadth-thrust"
     ],
     [
@@ -5035,7 +5148,7 @@
   [
    "Anthropic",
    "AI lab",
-   "Record close $157.05 Dec 24 (+2.71%), about $2.1T; about 1.01B shares unlock Jan 5–Feb 2 (Market Analysis, schedule unsourced); $17B Nvidia chip-debt talks early (press); listed as ANT",
+   "Fell 5.65% to $144.70 Dec 31 (Stock Titan), from a $157.05 record Dec 24; about 1.01B shares unlock Jan 5–Feb 2 (Market Analysis, schedule unsourced); listed as ANT",
    "Whether AI demand pays for the capex",
    "High"
   ],
@@ -5719,11 +5832,11 @@
      "Korea Herald",
      "https://www.koreaherald.com/article/10825142"
     ],
-    "outcome": "pending",
-    "evidence": "Dec 17: Taylor 1 operating, mass production targeted 2027; Taylor 2 dated 2030 (company via Korea Times). Settles at year-end",
+    "outcome": "kept",
+    "evidence": "Dec 17: Taylor 1 in operation, mass production targeted 2027; Taylor 2 under construction, production 2030 (Korea Times)",
     "ev_src": [
      [
-      "Korea Times (Samsung Texas)",
+      "Korea Times (Samsung Texas, Dec 17)",
       "https://www.koreatimes.co.kr/business/companies/20261217/samsung-to-add-3-more-fabs-in-texas-investment-increases-to-133-bil"
      ]
     ]
@@ -6391,7 +6504,7 @@
  ],
  "edition": {
   "date": "2026-12-31",
-  "kind": "premarket",
-  "line": "December DRAM contracts; DDR5 −9.8% to $46, the first drop; DDR4 flat, settling the DDR4 call '$28 or below'; TSMC −1.15%; oil +5.7%"
+  "kind": "sweep",
+  "line": "Micron −2.61% to $680.03, −8.9% in three sessions; China tool licenses not renewed by year-end (press); 10-year 5.20%; Samsung Taylor claim kept"
  }
 }
