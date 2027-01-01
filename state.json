@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "asof": "2026-12-31",
- "updated": "2026-12-31T22:31:00Z",
+ "asof": "2027-01-01",
+ "updated": "2027-01-01T13:42:00Z",
  "brief": {
   "headline": "Micron fell 8.9% in three sessions after DDR5's first contract drop; 10-year at 5.20%, its highest close since Oct 13",
   "items": [
@@ -2692,7 +2692,7 @@
     "date": "2027-03-24",
     "text": "Fiscal Q2 results (date not announced)"
    },
-   "open_alert": "First DDR5 contract drop; DDR5 spot back above contract; Korea exports Jan 1",
+   "open_alert": "First DDR5 contract drop; DDR5 spot back above contract",
    "thesis": "The US memory bellwether: same cycle as SK hynix and Samsung, but it reports first and guides a quarter ahead, so its guide is the earliest hard read on James's 2029 view. Its 26 strategic customer agreements are its version of the long-term-contract leg.",
    "thesis_confirmed": false,
    "quarter": {
@@ -2812,6 +2812,27 @@
     }
    ],
    "log": [
+    {
+     "date": "2027-01-01",
+     "kind": "data",
+     "grade": "hard",
+     "what": "Korea's December chip exports $74.45B, +258.5% y/y, the first month any item topped $70B; +18% from November's $62.98B (+264.9%). Total exports $141.3B, +103.3%. 2026 chips $534.2B, +208% (Ministry of Trade). Memory not broken out.",
+     "impact": "Read-across: Korean chip shipments rose 18% m/m in December while Micron fell 8.9% in three sessions on the first DDR5 contract cut. The tape is ahead of the data; Jan 1–20 exports on Jan 21 test it.",
+     "src": [
+      [
+       "Korea Times / Yonhap (December exports $141.3B, chips $74.45B +258%)",
+       "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+      ],
+      [
+       "Newsis (Ministry of Trade release: chips +258.5%, 2026 $534.2B)",
+       "https://www.newsis.com/view/NISX20270101_0003932140"
+      ],
+      [
+       "Seoul Economic Daily (2026 exports $1.19T; chips +208%)",
+       "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "flow",
@@ -3252,7 +3273,7 @@
    "ticker": "000660.KS",
    "name": "SK hynix",
    "status": "watch",
-   "line": "China tool licenses not renewed by year-end (press); Korea exports Jan 1",
+   "line": "Korea's December chip exports a record $74.45B, +258.5%; China tool licenses unrenewed",
    "price": {
     "text": "₩1,124,000",
     "date": "Dec 30",
@@ -3260,8 +3281,8 @@
     "vs": "KOSPI −1.16% to 5,177.80; Samsung −2.76%; foreigners sold ₩244.4B, retail bought ₩1.14T; Seoul shut until Jan 4"
    },
    "next_event": {
-    "date": "2027-01-01",
-    "text": "Korea December exports"
+    "date": "2027-01-21",
+    "text": "Korea Jan 1–20 exports"
    },
    "open_alert": "Wuxi and Dalian licenses not renewed by Dec 31 (press); shipments case by case",
    "thesis": "James's stated view: memory prices won't roll over until 2029 at the earliest. Long-term agreements and the HBM moat turn a commodity cycle into something closer to recurring earnings, and a mid-single-digit forward P/E means the market doesn't believe it yet. Tiebreaker: if 2027 estimates keep rising while the stock falls, the drawdown is positioning, not the cycle.",
@@ -3319,13 +3340,13 @@
     {
      "text": "HBM4 share at Nvidia shifts materially to Samsung or Micron",
      "state": "watch",
-     "note": "Counterpoint (Dec 26, forecast): 2027 HBM shipments Samsung 40%, SK hynix 37%, from 31% and 46% in 2026; no Nvidia split",
+     "note": "Counterpoint (forecast): 2027 HBM Samsung 40%, SK hynix 37%; SK hynix began 8-high HBM4E mass production Dec 27",
      "since": "2026-11-27"
     },
     {
      "text": "Korea's semiconductor exports turn negative year on year",
      "state": "clear",
-     "note": "Dec 1–20 chips +237.3% y/y to $39.28B (hard), slower than Nov 1–20's +294.4%; full December on Jan 1",
+     "note": "December chips +258.5% y/y to a record $74.45B (hard), just under November's +264.9%; Jan 1–20 on Jan 21",
      "since": "2026-12-04"
     },
     {
@@ -3343,16 +3364,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-31",
-     "text": "US one-year tool approvals for Wuxi and Dalian fabs expire",
-     "confirmed": false
-    },
-    {
-     "date": "2027-01-01",
-     "text": "Korea December exports (usually the 1st)",
-     "confirmed": false
-    },
-    {
      "date": "2027-01-21",
      "text": "Korea Jan 1–20 exports",
      "confirmed": false
@@ -3366,9 +3377,35 @@
      "date": "2027-01-31",
      "text": "DRAMeXchange January contract prices",
      "confirmed": false
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Korea January exports (usually the 1st)",
+     "confirmed": false
     }
    ],
    "log": [
+    {
+     "date": "2027-01-01",
+     "kind": "data",
+     "grade": "hard",
+     "what": "Korea's December chip exports $74.45B, +258.5% y/y, the first month any item topped $70B; +18% from November's $62.98B (+264.9%). Total exports $141.3B, +103.3%. 2026 chips $534.2B, +208% (Ministry of Trade). Memory not broken out.",
+     "impact": "Volume and price leg: value growth held near November's pace, and Dec 1–20's +237.3% picked up into month-end. The negative-exports kill line is far off. Jan 1–20 exports on Jan 21 are next.",
+     "src": [
+      [
+       "Korea Times / Yonhap (December exports $141.3B, chips $74.45B +258%)",
+       "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+      ],
+      [
+       "Newsis (Ministry of Trade release: chips +258.5%, 2026 $534.2B)",
+       "https://www.newsis.com/view/NISX20270101_0003932140"
+      ],
+      [
+       "Seoul Economic Daily (2026 exports $1.19T; chips +208%)",
+       "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "legal",
@@ -3446,6 +3483,23 @@
       [
        "24/7 Wall St (law Jan 1; Dec 31 tool approvals)",
        "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/"
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-27",
+     "kind": "fundamental",
+     "grade": "company",
+     "what": "SK hynix release (Dec 27): HBM4E development done and mass production started, 8-high 32GB, over 16Gbps per pin, 20%+ better power than HBM4; pulled forward as demand shifted to 8-high. Units going to several big-tech customers, unnamed.",
+     "impact": "For the HBM-share line: SK hynix is shipping HBM4E in volume before Samsung's reported March start. No customer named, so Nvidia share is unproven; the Q4 call Jan 28 is the test.",
+     "src": [
+      [
+       "SK hynix Newsroom (HBM4E mass production, Dec 27)",
+       "https://news.skhynix.co.kr/mass-production-hbm4e/"
+      ],
+      [
+       "Korea JoongAng Daily (SK hynix begins HBM4E mass production)",
+       "https://www.koreajoongangdaily.com/business/sk-hynix-begins-hbm4e-mass-productionnbsp/13041265"
       ]
      ]
     },
@@ -3998,32 +4052,6 @@
        "https://www.trendforce.com/presscenter/news/20261119-13314.html"
       ]
      ]
-    },
-    {
-     "date": "2026-11-16",
-     "kind": "legal",
-     "grade": "press",
-     "what": "US court rejected a motion to dismiss the DRAM price-fixing class action against Samsung, SK hynix and Micron",
-     "impact": "Legal risk; no damages figure",
-     "src": [
-      [
-       "Herald Business",
-       "https://mbiz.heraldcorp.com/article/10938812"
-      ]
-     ]
-    },
-    {
-     "date": "2026-10-28",
-     "kind": "fundamental",
-     "grade": "company",
-     "what": "Record Q3; LTAs with 14 customers cover over half of 2027–28 capacity",
-     "impact": "Confirms the LTA leg",
-     "src": [
-      [
-       "Release",
-       "https://news.skhynix.com/en/q3-2026-business-results/"
-      ]
-     ]
     }
    ]
   },
@@ -4117,16 +4145,6 @@
    ],
    "events": [
     {
-     "date": "2026-12-31",
-     "text": "US one-year tool approvals for Xi'an NAND fab expire",
-     "confirmed": false
-    },
-    {
-     "date": "2027-01-01",
-     "text": "Korea December exports (usually the 1st)",
-     "confirmed": false
-    },
-    {
      "date": "2027-01-07",
      "text": "Q4 preliminary results (date not announced)",
      "confirmed": false
@@ -4145,9 +4163,35 @@
      "date": "2027-01-31",
      "text": "DRAMeXchange January contract prices",
      "confirmed": false
+    },
+    {
+     "date": "2027-02-01",
+     "text": "Korea January exports (usually the 1st)",
+     "confirmed": false
     }
    ],
    "log": [
+    {
+     "date": "2027-01-01",
+     "kind": "data",
+     "grade": "hard",
+     "what": "Korea's December chip exports $74.45B, +258.5% y/y, the first month any item topped $70B; +18% from November's $62.98B (+264.9%). Total exports $141.3B, +103.3%. 2026 chips $534.2B, +208% (Ministry of Trade). Memory not broken out.",
+     "impact": "Memory value still rising in the month DDR5 contracts fell 9.8%: December shipments priced on earlier contracts. Q4 preliminary about Jan 7 tests the profit line.",
+     "src": [
+      [
+       "Korea Times / Yonhap (December exports $141.3B, chips $74.45B +258%)",
+       "https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales"
+      ],
+      [
+       "Newsis (Ministry of Trade release: chips +258.5%, 2026 $534.2B)",
+       "https://www.newsis.com/view/NISX20270101_0003932140"
+      ],
+      [
+       "Seoul Economic Daily (2026 exports $1.19T; chips +208%)",
+       "https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom"
+      ]
+     ]
+    },
     {
      "date": "2026-12-31",
      "kind": "legal",
@@ -4651,36 +4695,6 @@
  ],
  "calendar": [
   {
-   "date": "2026-12-31",
-   "text": "Nvidia board and GC replies to Senate testimony request due",
-   "names": [
-    "nvda"
-   ],
-   "confirmed": true,
-   "src": "https://stocktwits.com/news-articles/markets/equity/us-senators-warren-and-scott-summon-nvidia-board-for-a-public-hearing/cNdcpjCRa2u"
-  },
-  {
-   "date": "2026-12-31",
-   "text": "US one-year tool approvals for SK hynix Wuxi and Dalian and Samsung Xi'an expire",
-   "names": [
-    "skhynix",
-    "samsung"
-   ],
-   "confirmed": false,
-   "src": "https://247wallst.com/investing/2026/12/28/sk-hynix-and-samsung-stocks-slide-in-asias-first-trade-on-trumps-chip-bill-flip/"
-  },
-  {
-   "date": "2027-01-01",
-   "tz": "Seoul",
-   "text": "Korea December exports (Ministry of Trade, usually the 1st)",
-   "names": [
-    "skhynix",
-    "samsung"
-   ],
-   "confirmed": false,
-   "src": ""
-  },
-  {
    "date": "2027-01-01",
    "text": "Export Controls Modernization Act becomes law without Trump's signature (AP: Jan 1; NYT said Jan 2)",
    "names": [
@@ -4761,6 +4775,17 @@
    ],
    "confirmed": false,
    "src": "https://www.ebn.co.kr/news/articleView.html?idxno=1735579"
+  },
+  {
+   "date": "2027-02-01",
+   "tz": "Seoul",
+   "text": "Korea January exports (Ministry of Trade, usually the 1st)",
+   "names": [
+    "skhynix",
+    "samsung"
+   ],
+   "confirmed": false,
+   "src": ""
   },
   {
    "date": "2027-02-03",
@@ -6442,8 +6467,8 @@
    "closes": "2026-12-31",
    "resolves": "2027-01-01",
    "resolves_on": "Ministry of Trade December export release, Jan 1 (Seoul)",
-   "outcome": null,
-   "outcome_note": "",
+   "outcome": "below",
+   "outcome_note": "Korea's December chip exports $74.45B, +258.5% y/y, below November's +264.9% (Ministry of Trade, Jan 1).",
    "src": [
     "Korea Herald (November exports)",
     "https://mbiz.heraldcorp.com/article/10921532"
@@ -6500,11 +6525,37 @@
     "Samsung (Q3 2026 results)",
     "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results"
    ]
+  },
+  {
+   "id": "tsmc-dec-rev",
+   "topic": "foundry",
+   "posted": "2027-01-01",
+   "question": "TSMC's December revenue comes out by about Jan 10. Will it top November's NT$561.91B?",
+   "context": "November NT$561.91B, +63.5% y/y, −4.3% m/m; October's record NT$586.89B (TSMC releases). Q4 guide US$52.3–54.3B.",
+   "options": [
+    {
+     "id": "above",
+     "label": "Above NT$561.91B"
+    },
+    {
+     "id": "below",
+     "label": "NT$561.91B or below"
+    }
+   ],
+   "closes": "2027-01-07",
+   "resolves": "2027-01-10",
+   "resolves_on": "TSMC December revenue release, by about Jan 10 (Taipei)",
+   "outcome": null,
+   "outcome_note": "",
+   "src": [
+    "TSMC (November revenue)",
+    "https://pr.tsmc.com/english/news/3361"
+   ]
   }
  ],
  "edition": {
-  "date": "2026-12-31",
-  "kind": "sweep",
-  "line": "Micron −2.61% to $680.03, −8.9% in three sessions; China tool licenses not renewed by year-end (press); 10-year 5.20%; Samsung Taylor claim kept"
+  "date": "2027-01-01",
+  "kind": "premarket",
+  "line": "Holiday; US, Seoul and Taipei shut. SK hynix's Dec 27 HBM4E mass-production release logged; TSMC December revenue call posted"
  }
 }
